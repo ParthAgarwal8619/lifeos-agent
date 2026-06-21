@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lifeos": {
+      "command": "python",
+      "args": ["mcp_server/server.py"],
+      "cwd": "/path/to/lifeos-agent",
+      "env": {
+        "GOOGLE_API_KEY": "your_google_api_key_here"
+      }
+    }
+  }
+}
